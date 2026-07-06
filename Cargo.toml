@@ -1,0 +1,17 @@
+[package]
+name = "imgui"
+version = "0.1.0"
+authors = ["Junseop Weon <weonjs2129@gamil.com>"]
+edition = "2024"
+license = "Apache-2.0"
+homepage = "https://github.com/inggull/imgui-rs"
+description = "An Immediate Mode GUI library"
+
+[dependencies]
+time = { path = "../time" }
+log = { path = "../log" }
+glfw = "0.62"
+gl = "0.14"
+image = "0.25"
+nalgebra-glm = "0.21"
+rusttype = "0.9"
